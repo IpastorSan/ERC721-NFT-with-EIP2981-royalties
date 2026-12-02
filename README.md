@@ -1,5 +1,7 @@
 # Basic NFT Contract with EIP-2981 Royalties
 
+Write-up: [How to implement EIP-2981 royalties in your NFT smart contract](https://ignaciopastorsanchez.com/blog/how-to-implement-eip-2981-royalties-in-your-nft-smart-contract)
+
 This is a basic NFT contract that you could find in the wild. I kept it minimal yet useful. It is designed with a 10k pfp project in mind.
 
 Features:
